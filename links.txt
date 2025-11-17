@@ -1,0 +1,13 @@
+
+
+Deep Learning #1 Lab 1: Single-Layer Perceptron
+
+https://www.kaggle.com/code/raedaddala/deep-learning-1-lab-1-single-layer-perceptron
+
+
+*****************************
+
+
+Complete NLP Pipeline 🤖
+
+https://www.kaggle.com/code/suvroo/complete-nlp-pipeline
